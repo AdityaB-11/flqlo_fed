@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Screensaver
+Name=Fliqlo
+Comment=Fliqlo-style flip clock screensaver
+Exec=fliqlo -root
+TryExec=fliqlo
+X-GNOME-AllowExclude=true
